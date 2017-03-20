@@ -8,7 +8,6 @@ It's a tiny util script to save time for translators or developers
 
 atom.commands.add 'atom-text-editor', 'i18n-dev:open-all-settings-cson', ->
   return unless editor = atom.workspace.getActiveTextEditor()
-  editorElement = atom.views.getView(editor)
 
   path = require('path')
   fs = require('fs')
