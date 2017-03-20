@@ -27,4 +27,4 @@ atom.commands.add 'atom-workspace', 'i18n-dev:open-all-settings-cson', ->
 
 Review:
   - you can customize `fileName` to extend this script
-  - it's a good change to practice `Promise` and array proto functions : ]
+  - a good change to practice `Promise` and array prototype functions like `map()`, `reduce()` : ]
