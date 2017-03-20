@@ -6,8 +6,8 @@ It's a tiny util script to save time for translators or developers
 # 1. rename projRoot to your path
 # 2. copy following to your init.config
 
-atom.commands.add 'atom-text-editor', 'i18n-dev:open-all-settings-cson', ->
-  return unless editor = atom.workspace.getActiveTextEditor()
+atom.commands.add 'atom-workspace', 'i18n-dev:open-all-settings-cson', ->
+  return unless atom.workspace.getActivePane()
 
   path = require('path')
   fs = require('fs')
