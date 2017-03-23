@@ -19,10 +19,9 @@ atom.commands.add 'atom-workspace', 'i18n-dev:open-all-settings-cson', ->
   csons = locales.map((locale) => path.join(projRoot, 'def', locale, fileName))
 
   # open files in sequential order
-  initPromise = Promise.resolve('start')
   csons.reduce((cur, nextCson) =>
     cur.then(() => atom.workspace.open(nextCson))
-  , initPromise)
+  , Promise.resolve('start'))
 ```
 
 Review:
