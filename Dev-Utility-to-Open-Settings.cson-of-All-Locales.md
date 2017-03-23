@@ -25,6 +25,6 @@ atom.commands.add 'atom-workspace', 'i18n-dev:open-all-settings-cson', ->
 ```
 
 Review:
-  - `atom.workspace.open(nextCson)` always returns one *resolved* promise even path is bad (atom handles it) so we don't need `catch()` here
+  - `atom.workspace.open(nextCson)` always returns one *resolved* promise even path is bad (atom handles that for you) so we don't need `catch()` in the end of promise chain
   - you can customize `fileName` to extend this script
   - a good chance to practice combining `Promise` and array methods `reduce()` : ]
